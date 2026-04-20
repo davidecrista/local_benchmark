@@ -43,6 +43,10 @@ A comprehensive Python toolkit for benchmarking local Large Language Models (LLM
      ```
    - The key is loaded automatically using `python-dotenv`.
 
+4. **Download the deisred LLM models with Ollama**
+   - Ollama pull llama3
+   - Ollama pull mistral
+   - ...
 ---
 
 ## Configuration
@@ -97,7 +101,8 @@ uv run streamlit run dashboard.py
 ├── dashboard.py          # Streamlit dashboard for results
 ├── pyproject.toml        # Project dependencies
 ├── .env                  # OpenAI API key (not in repo)
-├── benchmark_pro.csv     # Benchmark results
+├── output/
+│   └── benchmark_pro.csv # Benchmark results
 └── README.md             # Project documentation
 ```
 
@@ -125,4 +130,5 @@ uv run streamlit run dashboard.py
 
 ## License
 
-[Add your license here]
+MIT
+
