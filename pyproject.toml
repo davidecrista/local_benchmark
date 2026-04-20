@@ -1,0 +1,16 @@
+[project]
+name = "local-benchmark"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "openai>=2.32.0",
+    "psutil>=7.2.2",
+    "psutils>=3.3.14",
+    "python-dotenv>=1.0.0",
+    "requests>=2.33.1",
+    "streamlit>=1.56.0",
+]
