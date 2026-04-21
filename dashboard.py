@@ -51,12 +51,12 @@ def plot_metric(metric, title):
 col1, col2 = st.columns(2)
 
 with col1:
-    plot_metric("tps", "⚡ Tokens/sec")
-    plot_metric("accuracy", "🎯 Accuracy")
+    plot_metric("tps (tokens/s)", "⚡ Tokens/sec")
+    plot_metric("accuracy (1-5)", "🎯 Accuracy")
 
 with col2:
-    plot_metric("avg_time", "⏱️ Tempo medio")
-    plot_metric("hallucination", "🧠 Hallucination score")
+    plot_metric("avg_time (s)", "⏱️ Tempo medio")
+    plot_metric("hallucination (1-5)", "🧠 Hallucination score")
 
 # -----------------------
 # RANKING
@@ -69,13 +69,13 @@ for model in grouped.index:
     row = grouped.loc[model]
 
     quality = (
-        row["accuracy"] * 0.4
-        + row["coherence"] * 0.2
-        + row["adherence"] * 0.2
-        + row["hallucination"] * 0.2
+        row["accuracy (1-5)"] * 0.4
+        + row["coherence (1-5)"] * 0.2
+        + row["adherence (1-5)"] * 0.2
+        + row["hallucination (1-5)"] * 0.2
     )
 
-    score = quality * 0.7 + (row["tps"] / 50) * 0.3
+    score = quality * 0.7 + (row["tps (tokens/s)"] / 50) * 0.3
 
     ranking.append((model, score))
 
